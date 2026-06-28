@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Join Family Group - MediLink</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-highest": "#d5e3fc",
+                      "error": "#ba1a1a",
+                      "on-tertiary-fixed-variant": "#444749",
+                      "tertiary-fixed": "#e0e3e5",
+                      "outline-variant": "#c3c5d7",
+                      "background": "#f8f9ff",
+                      "surface-container": "#e6eeff",
+                      "secondary-fixed-dim": "#57dcb4",
+                      "on-surface": "#0d1c2e",
+                      "inverse-surface": "#233144",
+                      "on-secondary-fixed": "#002117",
+                      "on-error-container": "#93000a",
+                      "surface-bright": "#f8f9ff",
+                      "inverse-primary": "#b4c5ff",
+                      "secondary-container": "#74f6cd",
+                      "on-primary-fixed": "#00174c",
+                      "on-tertiary": "#ffffff",
+                      "surface-dim": "#ccdbf3",
+                      "on-primary-fixed-variant": "#003daa",
+                      "on-primary-container": "#f2f2ff",
+                      "primary-fixed": "#dbe1ff",
+                      "on-tertiary-container": "#f1f3f5",
+                      "surface-variant": "#d5e3fc",
+                      "on-secondary": "#ffffff",
+                      "primary-fixed-dim": "#b4c5ff",
+                      "surface-container-high": "#dce9ff",
+                      "on-error": "#ffffff",
+                      "on-secondary-container": "#007057",
+                      "on-tertiary-fixed": "#191c1e",
+                      "tertiary-container": "#6c6f71",
+                      "on-primary": "#ffffff",
+                      "on-background": "#0d1c2e",
+                      "surface": "#f8f9ff",
+                      "inverse-on-surface": "#eaf1ff",
+                      "outline": "#737686",
+                      "surface-tint": "#0352dd",
+                      "tertiary": "#535759",
+                      "primary-container": "#2a64ee",
+                      "surface-container-low": "#eff4ff",
+                      "on-surface-variant": "#434655",
+                      "error-container": "#ffdad6",
+                      "primary": "#004bcc",
+                      "secondary-fixed": "#77f9cf",
+                      "surface-container-lowest": "#ffffff",
+                      "secondary": "#006c53",
+                      "on-secondary-fixed-variant": "#00513e",
+                      "tertiary-fixed-dim": "#c4c7c9"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "xl": "32px",
+                      "xs": "4px",
+                      "sm": "12px",
+                      "lg": "24px",
+                      "md": "16px",
+                      "container-margin-mobile": "16px",
+                      "gutter": "16px",
+                      "container-margin-desktop": "40px",
+                      "base": "8px"
+              },
+              "fontFamily": {
+                      "body-md": [
+                              "Atkinson Hyperlegible Next"
+                      ],
+                      "label-sm": [
+                              "Atkinson Hyperlegible Next"
+                      ],
+                      "headline-lg-mobile": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-lg": [
+                              "Atkinson Hyperlegible Next"
+                      ],
+                      "display-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-md": [
+                              "Atkinson Hyperlegible Next"
+                      ]
+              },
+              "fontSize": {
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "22px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        .code-input-field:focus-within {
+            border-color: theme('colors.primary');
+            box-shadow: 0 0 0 2px theme('colors.primary-fixed');
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background h-full flex flex-col text-on-surface">
+<!-- TopAppBar (Transactional - Hidden Nav, Keep Header) -->
+<header class="w-full sticky top-0 bg-surface dark:bg-surface-dim flat no shadows z-50">
+<div class="flex items-center justify-between px-container-margin-mobile h-16 w-full">
+<button class="text-on-surface-variant dark:text-outline hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-colors active:scale-95 transition-transform duration-200 p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</button>
+<div class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-primary dark:text-primary-fixed-dim">
+                MediLink
+            </div>
+<div class="w-10"></div> <!-- Spacer for centering -->
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow flex flex-col items-center justify-center px-container-margin-mobile py-lg pb-xl max-w-md mx-auto w-full">
+<div class="w-full bg-surface-container-lowest shadow-lg rounded-xl p-lg flex flex-col items-center text-center">
+<!-- Graphic/Icon -->
+<div class="w-20 h-20 bg-primary-fixed rounded-full flex items-center justify-center mb-md shadow-sm">
+<span class="material-symbols-outlined text-on-primary-fixed text-4xl" style="font-variation-settings: 'FILL' 1;">groups</span>
+</div>
+<!-- Titles -->
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface mb-xs">Join Family Group</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg">Enter the 6-digit invitation code to connect with your family members.</p>
+<!-- Input Area -->
+<div class="w-full mb-lg">
+<label class="sr-only" for="inviteCode">Invitation Code</label>
+<div class="flex gap-2 justify-center">
+<input class="w-12 h-14 text-center font-headline-md text-headline-md rounded-lg border-outline-variant bg-surface-container-lowest focus:ring-primary focus:border-primary text-on-surface" maxlength="1" type="text"/>
+<input class="w-12 h-14 text-center font-headline-md text-headline-md rounded-lg border-outline-variant bg-surface-container-lowest focus:ring-primary focus:border-primary text-on-surface" maxlength="1" type="text"/>
+<input class="w-12 h-14 text-center font-headline-md text-headline-md rounded-lg border-outline-variant bg-surface-container-lowest focus:ring-primary focus:border-primary text-on-surface" maxlength="1" type="text"/>
+<span class="text-on-surface-variant font-headline-md text-headline-md flex items-center">-</span>
+<input class="w-12 h-14 text-center font-headline-md text-headline-md rounded-lg border-outline-variant bg-surface-container-lowest focus:ring-primary focus:border-primary text-on-surface" maxlength="1" type="text"/>
+<input class="w-12 h-14 text-center font-headline-md text-headline-md rounded-lg border-outline-variant bg-surface-container-lowest focus:ring-primary focus:border-primary text-on-surface" maxlength="1" type="text"/>
+<input class="w-12 h-14 text-center font-headline-md text-headline-md rounded-lg border-outline-variant bg-surface-container-lowest focus:ring-primary focus:border-primary text-on-surface" maxlength="1" type="text"/>
+</div>
+</div>
+<!-- Action Button -->
+<button class="w-full min-h-[44px] bg-primary text-on-primary font-label-md text-label-md rounded-full py-3 px-6 mb-md hover:bg-on-primary-fixed-variant transition-colors shadow-sm active:scale-95 duration-150">
+                Join Group
+            </button>
+<!-- Support Text -->
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Don't have a code? <br/>
+<span class="text-primary font-label-md text-label-md cursor-pointer hover:underline">Ask your caretaker for an invite.</span>
+</p>
+</div>
+</main>
+<script>
+        // Simple script to auto-focus next input field
+        const inputs = document.querySelectorAll('input[type="text"]');
+        inputs.forEach((input, index) => {
+            input.addEventListener('input', () => {
+                if (input.value.length === 1 && index < inputs.length - 1) {
+                    inputs[index + 1].focus();
+                }
+            });
+            input.addEventListener('keydown', (e) => {
+                if (e.key === 'Backspace' && input.value === '' && index > 0) {
+                    inputs[index - 1].focus();
+                }
+            });
+        });
+    </script>
+</body></html>

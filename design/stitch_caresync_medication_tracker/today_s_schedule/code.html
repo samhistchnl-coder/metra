@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MediLink - Today</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "background": "#f8f9ff",
+                      "surface": "#f8f9ff",
+                      "surface-container-highest": "#d5e3fc",
+                      "primary": "#004bcc",
+                      "on-tertiary-fixed-variant": "#444749",
+                      "secondary": "#006c53",
+                      "inverse-primary": "#b4c5ff",
+                      "secondary-fixed-dim": "#57dcb4",
+                      "on-error-container": "#93000a",
+                      "tertiary-fixed": "#e0e3e5",
+                      "on-primary-fixed-variant": "#003daa",
+                      "on-primary": "#ffffff",
+                      "primary-container": "#2a64ee",
+                      "error": "#ba1a1a",
+                      "tertiary-container": "#6c6f71",
+                      "on-background": "#0d1c2e",
+                      "surface-container-high": "#dce9ff",
+                      "on-primary-fixed": "#00174c",
+                      "surface-variant": "#d5e3fc",
+                      "inverse-on-surface": "#eaf1ff",
+                      "on-secondary": "#ffffff",
+                      "secondary-fixed": "#77f9cf",
+                      "secondary-container": "#74f6cd",
+                      "surface-dim": "#ccdbf3",
+                      "on-tertiary": "#ffffff",
+                      "primary-fixed": "#dbe1ff",
+                      "error-container": "#ffdad6",
+                      "surface-tint": "#0352dd",
+                      "on-secondary-fixed": "#002117",
+                      "on-secondary-fixed-variant": "#00513e",
+                      "inverse-surface": "#233144",
+                      "on-surface-variant": "#434655",
+                      "surface-bright": "#f8f9ff",
+                      "on-error": "#ffffff",
+                      "surface-container-low": "#eff4ff",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-container": "#e6eeff",
+                      "outline-variant": "#c3c5d7",
+                      "on-tertiary-container": "#f1f3f5",
+                      "on-primary-container": "#f2f2ff",
+                      "outline": "#737686",
+                      "on-tertiary-fixed": "#191c1e",
+                      "on-surface": "#0d1c2e",
+                      "tertiary-fixed-dim": "#c4c7c9",
+                      "tertiary": "#535759",
+                      "on-secondary-container": "#007057",
+                      "primary-fixed-dim": "#b4c5ff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "xs": "4px",
+                      "xl": "32px",
+                      "container-margin-mobile": "16px",
+                      "container-margin-desktop": "40px",
+                      "base": "8px",
+                      "sm": "12px",
+                      "lg": "24px",
+                      "md": "16px",
+                      "gutter": "16px"
+              },
+              "fontFamily": {
+                      "label-md": [
+                              "Atkinson Hyperlegible Next"
+                      ],
+                      "headline-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-lg-mobile": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-sm": [
+                              "Atkinson Hyperlegible Next"
+                      ],
+                      "headline-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "display-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-md": [
+                              "Atkinson Hyperlegible Next"
+                      ],
+                      "body-lg": [
+                              "Atkinson Hyperlegible Next"
+                      ]
+              },
+              "fontSize": {
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-lg-mobile": [
+                              "22px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-md": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md min-h-screen pb-24 selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-surface-dim flex items-center justify-between px-container-margin-mobile h-16 w-full z-50 sticky top-0 flat no shadows">
+<div class="flex items-center gap-4 hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-colors active:scale-95 transition-transform duration-200 p-2 rounded-full cursor-pointer">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed-dim" style="font-variation-settings: 'FILL' 0;">arrow_back</span>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-primary dark:text-primary-fixed-dim tracking-tight">MediLink</h1>
+<div class="w-10"></div> <!-- Spacer for balance -->
+</header>
+<main class="px-container-margin-mobile max-w-3xl mx-auto py-lg space-y-xl">
+<!-- Header & Progress -->
+<section class="space-y-lg">
+<div>
+<h2 class="font-display-lg text-display-lg text-on-surface">Good morning, Jane</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-2">Monday, October 16th</p>
+</div>
+<!-- Daily Progress Card -->
+<div class="bg-surface-container-lowest rounded-xl p-lg shadow-[0_4px_12px_rgba(0,0,0,0.05)] border border-surface-container">
+<div class="flex justify-between items-end mb-4">
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Daily Progress</p>
+<p class="font-headline-md text-headline-md text-primary mt-1">2 of 4 doses taken</p>
+</div>
+<div class="w-12 h-12 rounded-full border-4 border-primary-container flex items-center justify-center bg-surface-container-low">
+<span class="font-label-md text-label-md text-primary">50%</span>
+</div>
+</div>
+<!-- Progress Bar -->
+<div class="h-3 w-full bg-surface-container rounded-full overflow-hidden flex">
+<div class="h-full bg-secondary-container w-1/4"></div>
+<div class="h-full bg-secondary-container w-1/4 border-l border-surface-container-lowest"></div>
+<div class="h-full bg-transparent w-1/4"></div>
+<div class="h-full bg-transparent w-1/4"></div>
+</div>
+</div>
+</section>
+<!-- Timeline / Schedule -->
+<section>
+<div class="flex items-center justify-between mb-md">
+<h3 class="font-headline-md text-headline-md text-on-surface">Today's Schedule</h3>
+<div class="flex gap-2">
+<button class="font-label-sm text-label-sm px-3 py-1.5 rounded-full bg-primary-container text-on-primary-container">All</button>
+<button class="font-label-sm text-label-sm px-3 py-1.5 rounded-full bg-surface-container text-on-surface-variant">Morning</button>
+</div>
+</div>
+<div class="relative pl-6 space-y-lg before:absolute before:inset-y-0 before:left-[11px] before:w-0.5 before:bg-surface-container-high">
+<!-- Completed Dose (Morning) -->
+<div class="relative">
+<div class="absolute -left-[30px] top-6 w-6 h-6 rounded-full bg-secondary-container border-4 border-surface flex items-center justify-center z-10">
+<span class="material-symbols-outlined text-on-secondary-container text-[14px]" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-md shadow-[0_4px_12px_rgba(0,0,0,0.05)] opacity-80 border-l-4 border-secondary-container">
+<div class="flex justify-between items-start mb-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 0;">medication</span>
+<span class="font-label-sm text-label-sm text-secondary bg-secondary-container/20 px-2 py-0.5 rounded-sm">8:00 AM • Taken</span>
+</div>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface line-through decoration-on-surface-variant/50">Lisinopril</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">10mg • 1 tablet with food</p>
+</div>
+</div>
+<!-- Completed Dose (Morning 2) -->
+<div class="relative">
+<div class="absolute -left-[30px] top-6 w-6 h-6 rounded-full bg-secondary-container border-4 border-surface flex items-center justify-center z-10">
+<span class="material-symbols-outlined text-on-secondary-container text-[14px]" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-md shadow-[0_4px_12px_rgba(0,0,0,0.05)] opacity-80 border-l-4 border-secondary-container">
+<div class="flex justify-between items-start mb-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-container" style="font-variation-settings: 'FILL' 0;">medication</span>
+<span class="font-label-sm text-label-sm text-secondary bg-secondary-container/20 px-2 py-0.5 rounded-sm">8:00 AM • Taken</span>
+</div>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface line-through decoration-on-surface-variant/50">Metformin</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">500mg • 1 tablet</p>
+</div>
+</div>
+<!-- Overdue Dose (Midday) -->
+<div class="relative">
+<div class="absolute -left-[30px] top-6 w-6 h-6 rounded-full bg-error border-4 border-surface flex items-center justify-center z-10 animate-pulse">
+<span class="material-symbols-outlined text-on-error text-[14px]" style="font-variation-settings: 'FILL' 1;">priority_high</span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-md shadow-[0_8px_16px_rgba(0,0,0,0.08)] border-l-4 border-error relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-error-container/20 rounded-bl-full -z-10"></div>
+<div class="flex justify-between items-start mb-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-error" style="font-variation-settings: 'FILL' 1;">capture</span>
+<span class="font-label-sm text-label-sm text-error bg-error-container px-2 py-0.5 rounded-sm font-bold">1:00 PM • Overdue</span>
+</div>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface">Amoxicillin</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">250mg • 1 capsule</p>
+<button class="w-full bg-primary hover:bg-on-primary-fixed-variant active:scale-[0.98] transition-all text-on-primary font-label-md text-label-md py-3 rounded-lg flex justify-center items-center gap-2 min-h-[44px]">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+                            Log Dose Now
+                        </button>
+</div>
+</div>
+<!-- Upcoming Dose (Evening) -->
+<div class="relative">
+<div class="absolute -left-[30px] top-6 w-6 h-6 rounded-full bg-surface-container-highest border-4 border-surface flex items-center justify-center z-10">
+<span class="w-2 h-2 rounded-full bg-outline"></span>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-md shadow-[0_4px_12px_rgba(0,0,0,0.05)] border border-surface-container">
+<div class="flex justify-between items-start mb-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-outline" style="font-variation-settings: 'FILL' 0;">medication</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant bg-surface-container px-2 py-0.5 rounded-sm">8:00 PM • Upcoming</span>
+</div>
+</div>
+<h4 class="font-headline-md text-headline-md text-on-surface">Atorvastatin</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">20mg • 1 tablet before bed</p>
+<button class="w-full bg-surface-container-low border border-outline-variant hover:bg-surface-container active:scale-[0.98] transition-all text-primary font-label-md text-label-md py-3 rounded-lg flex justify-center items-center gap-2 min-h-[44px]">
+                            Take Early
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="md:hidden bg-surface-container-lowest dark:bg-surface-dim fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-2 pb-safe shadow-[0_-4px_12px_rgba(0,0,0,0.05)] rounded-t-xl">
+<!-- Active: Today -->
+<a class="flex flex-col items-center justify-center bg-primary-container dark:bg-primary text-on-primary-container dark:text-on-primary rounded-full px-4 py-1 active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">event_upcoming</span>
+<span class="font-label-sm text-label-sm font-bold">Today</span>
+</a>
+<!-- Inactive: Meds -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline px-4 py-1 hover:bg-surface-container-high dark:hover:bg-surface-variant rounded-full active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 0;">medication</span>
+<span class="font-label-sm text-label-sm">Meds</span>
+</a>
+<!-- Inactive: Reports -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline px-4 py-1 hover:bg-surface-container-high dark:hover:bg-surface-variant rounded-full active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 0;">assessment</span>
+<span class="font-label-sm text-label-sm">Reports</span>
+</a>
+<!-- Inactive: Profile -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline px-4 py-1 hover:bg-surface-container-high dark:hover:bg-surface-variant rounded-full active:scale-90 transition-all duration-150" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 0;">person</span>
+<span class="font-label-sm text-label-sm">Profile</span>
+</a>
+</nav>
+</body></html>

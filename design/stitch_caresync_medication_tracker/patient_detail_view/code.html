@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Patient Detail - MediLink</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Atkinson+Hyperlegible+Next:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary-fixed": "#e0e3e5",
+                      "primary-fixed-dim": "#b4c5ff",
+                      "on-secondary-fixed-variant": "#00513e",
+                      "surface-container-high": "#dce9ff",
+                      "on-tertiary-fixed-variant": "#444749",
+                      "on-secondary-container": "#007057",
+                      "tertiary-fixed-dim": "#c4c7c9",
+                      "on-tertiary-container": "#f1f3f5",
+                      "primary-container": "#2a64ee",
+                      "on-background": "#0d1c2e",
+                      "secondary": "#006c53",
+                      "on-secondary": "#ffffff",
+                      "surface-bright": "#f8f9ff",
+                      "outline": "#737686",
+                      "secondary-container": "#74f6cd",
+                      "inverse-primary": "#b4c5ff",
+                      "error-container": "#ffdad6",
+                      "surface-tint": "#0352dd",
+                      "surface-container-highest": "#d5e3fc",
+                      "surface-container-lowest": "#ffffff",
+                      "error": "#ba1a1a",
+                      "primary": "#004bcc",
+                      "surface-container": "#e6eeff",
+                      "secondary-fixed": "#77f9cf",
+                      "on-tertiary": "#ffffff",
+                      "inverse-surface": "#233144",
+                      "on-surface": "#0d1c2e",
+                      "on-tertiary-fixed": "#191c1e",
+                      "surface-variant": "#d5e3fc",
+                      "primary-fixed": "#dbe1ff",
+                      "on-error": "#ffffff",
+                      "tertiary": "#535759",
+                      "secondary-fixed-dim": "#57dcb4",
+                      "on-secondary-fixed": "#002117",
+                      "on-primary-container": "#f2f2ff",
+                      "on-primary": "#ffffff",
+                      "inverse-on-surface": "#eaf1ff",
+                      "background": "#f8f9ff",
+                      "on-primary-fixed": "#00174c",
+                      "on-error-container": "#93000a",
+                      "surface": "#f8f9ff",
+                      "tertiary-container": "#6c6f71",
+                      "surface-dim": "#ccdbf3",
+                      "surface-container-low": "#eff4ff",
+                      "on-surface-variant": "#434655",
+                      "outline-variant": "#c3c5d7",
+                      "on-primary-fixed-variant": "#003daa"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "lg": "24px",
+                      "container-margin-desktop": "40px",
+                      "container-margin-mobile": "16px",
+                      "md": "16px",
+                      "xs": "4px",
+                      "base": "8px",
+                      "xl": "32px",
+                      "sm": "12px",
+                      "gutter": "16px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "display-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-sm": [
+                              "Atkinson Hyperlegible Next"
+                      ],
+                      "headline-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-lg": [
+                              "Atkinson Hyperlegible Next"
+                      ],
+                      "label-md": [
+                              "Atkinson Hyperlegible Next"
+                      ],
+                      "body-md": [
+                              "Atkinson Hyperlegible Next"
+                      ],
+                      "headline-lg": [
+                              "Plus Jakarta Sans"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": [
+                              "22px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-md": [
+                              "20px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+<style>
+        body { background-color: #F8FAFC; } /* Level 0 Background */
+        .card-shadow { box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-body-md text-on-surface antialiased w-full max-w-md mx-auto relative bg-[#F8FAFC]">
+<!-- TopAppBar -->
+<header class="bg-surface w-full top-0 sticky z-10 flex items-center justify-between px-md py-base w-full">
+<button class="text-primary p-2 rounded-full hover:bg-surface-container-low transition-colors cursor-pointer active:scale-95 duration-200 flex items-center justify-center min-w-[44px] min-h-[44px]">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile font-bold text-on-surface">Martha (Mom)</h1>
+<button class="text-primary p-2 rounded-full hover:bg-surface-container-low transition-colors cursor-pointer active:scale-95 duration-200 flex items-center justify-center min-w-[44px] min-h-[44px]">
+<span class="material-symbols-outlined">edit</span>
+</button>
+</header>
+<main class="pb-24 px-container-margin-mobile flex flex-col gap-lg mt-md">
+<!-- Header Section (Bento Grid Style) -->
+<section class="grid grid-cols-2 gap-sm">
+<div class="col-span-2 bg-white rounded-xl p-md flex items-center gap-md card-shadow border border-surface-variant">
+<img class="w-16 h-16 rounded-full object-cover border-2 border-primary-fixed" data-alt="A close-up portrait of an elderly woman with silver hair, smiling warmly. She is wearing a soft blue cardigan. The lighting is bright and natural, reflecting a clean, clinical yet comforting modern healthcare environment. Soft focus background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiy7Pnrwa3Wk2pmNYxGsRY3scuP35JGHn-y8PfyXfmsi1cibQwrAcd_EaYePrRsyO1wSSxxX8O7Y2RvGSdsR-RaUy2V9NomOgb2cmpOhfTFqdFK3gA6xDne4bNYr8Db5tN9Yf42azo91zoumCMcUAISaWVEP46yMKlCrmvCLwXHj-Sd0-pRKRGKemFCRdUYlm15k_IHr1hWW7ANywLh7HewYFSz21LebsX8HXqW9rLJS7SKTcrZLBWmvG3zy6ckqzK3ncbwQDPQ4Q"/>
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Weekly Adherence</h2>
+<div class="flex items-center gap-xs text-secondary font-label-md text-label-md">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span>95% this week</span>
+</div>
+</div>
+</div>
+<div class="bg-primary-container text-on-primary-container rounded-xl p-md flex flex-col justify-between h-24 card-shadow">
+<span class="material-symbols-outlined mb-xs">medication</span>
+<div>
+<div class="font-display-lg text-display-lg">5</div>
+<div class="font-label-sm text-label-sm opacity-90">Active Meds</div>
+</div>
+</div>
+<div class="bg-white text-on-surface rounded-xl p-md flex flex-col justify-between h-24 card-shadow border border-surface-variant">
+<span class="material-symbols-outlined text-tertiary mb-xs">schedule</span>
+<div>
+<div class="font-headline-md text-headline-md">1:00 PM</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Next Dose</div>
+</div>
+</div>
+</section>
+<!-- Today's Schedule Timeline -->
+<section>
+<h3 class="font-headline-md text-headline-md mb-md">Today's Schedule</h3>
+<div class="flex flex-col gap-sm relative pl-4 border-l-2 border-surface-variant ml-2">
+<!-- Taken -->
+<div class="relative pl-sm">
+<div class="absolute -left-[23px] top-1 w-3 h-3 rounded-full bg-secondary ring-4 ring-white"></div>
+<div class="bg-white p-sm rounded-lg card-shadow border border-surface-variant flex justify-between items-center opacity-80">
+<div>
+<div class="font-label-md text-label-md text-secondary">8:00 AM • Taken</div>
+<div class="font-body-md text-body-md font-semibold">Lisinopril (10mg)</div>
+</div>
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</div>
+<!-- Upcoming -->
+<div class="relative pl-sm">
+<div class="absolute -left-[23px] top-1 w-3 h-3 rounded-full bg-primary ring-4 ring-white"></div>
+<div class="bg-white p-sm rounded-lg card-shadow border-2 border-primary-fixed flex justify-between items-center">
+<div>
+<div class="font-label-md text-label-md text-primary">1:00 PM • Upcoming</div>
+<div class="font-body-md text-body-md font-semibold">Metformin (500mg)</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Take with food</div>
+</div>
+<button class="bg-primary text-white rounded-full px-4 py-2 font-label-md text-label-md min-h-[44px] hover:bg-surface-tint active:scale-95 transition-all">
+                            Mark Taken
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Medication List -->
+<section>
+<h3 class="font-headline-md text-headline-md mb-md">Medication List</h3>
+<div class="flex flex-col gap-sm">
+<div class="bg-white p-sm rounded-xl card-shadow border border-surface-variant flex items-center gap-sm">
+<div class="w-12 h-12 rounded-full bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">pill</span>
+</div>
+<div class="flex-1">
+<div class="font-body-md text-body-md font-semibold">Lisinopril</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">10mg • Daily</div>
+</div>
+<div class="text-right">
+<div class="font-label-sm text-label-sm text-on-surface-variant">Refill</div>
+<div class="font-label-md text-label-md text-secondary">In 12 days</div>
+</div>
+</div>
+<div class="bg-white p-sm rounded-xl card-shadow border border-surface-variant flex items-center gap-sm">
+<div class="w-12 h-12 rounded-full bg-surface-container-low flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">vaccines</span>
+</div>
+<div class="flex-1">
+<div class="font-body-md text-body-md font-semibold">Metformin</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">500mg • Twice Daily</div>
+</div>
+<div class="text-right">
+<div class="font-label-sm text-label-sm text-on-surface-variant">Refill</div>
+<div class="font-label-md text-label-md text-secondary">In 5 days</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Actions -->
+<section class="flex flex-col gap-sm mt-sm">
+<button class="w-full bg-primary-container text-on-primary-container rounded-xl py-3 font-label-md text-label-md font-bold min-h-[44px] hover:bg-surface-container-high active:scale-95 transition-all flex items-center justify-center gap-2 card-shadow">
+<span class="material-symbols-outlined">add</span>
+                Log a Dose
+            </button>
+<button class="w-full bg-white text-primary border border-primary-fixed rounded-xl py-3 font-label-md text-label-md font-bold min-h-[44px] hover:bg-surface-container-low active:scale-95 transition-all card-shadow">
+                View Full History
+            </button>
+</section>
+</main>
+</body></html>
